@@ -1,0 +1,58 @@
+[
+ {
+  "shape": "Control Room",
+  "theme": "custom",
+  "axes": "light/grotesk-sans/chromatic-blue",
+  "hero": "asymmetric control panel with selectable skill lanes",
+  "nav": "compact rail with moving indicator",
+  "footer": "quiet status line",
+  "imagery": "none",
+  "photos": [],
+  "entry": "Lihat Proyek ke #proyek",
+  "fingerprint": "Rounded panels|Asymmetric bento|Mono labels|One moving lane|No imagery",
+  "sections": [
+   "hero",
+   "about",
+   "focus-areas",
+   "project-index",
+   "contact"
+  ],
+  "signature": "one moving active lane linking nav, skills and projects",
+  "waived": [
+   "render-tier gates unavailable without Chrome",
+   "Plus Jakarta Sans, mono labels and Framer Motion are user-directed",
+   "no screenshots available; finish review static only"
+  ],
+  "prompt": "Portofolio 2D Zakaria: ruang kendali web, data, forensik digital; modern, interaktif, light/dark.",
+  "date": "2026-11-29",
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page"
+ },
+ {
+  "shape": "Marquee Hero (Banner swap)",
+  "theme": "grid (deal: manual)",
+  "axes": "light/grotesk-sans/cool",
+  "hero": "Banner",
+  "nav": "edge-aligned",
+  "footer": "letter close",
+  "imagery": "none",
+  "entry": "Lihat Proyek ke #proyek",
+  "fingerprint": "Numbered by structure|Asymmetric spans|Hairline|Solid|None|Type-unmask",
+  "sections": [
+   "hero",
+   "about",
+   "focus-areas",
+   "project-index",
+   "contact"
+  ],
+  "signature": "the index rule reaching the four project rows",
+  "waived": [
+   "Grid no-strokes and no-scroll-reveal yield to the user hairlines and one reveal",
+   "render-tier gates unavailable without Chrome and grid.jpg unreadable"
+  ],
+  "prompt": "Buatkan website portofolio pribadi 2D dengan Next.js App Router, TypeScript, dan Tailwind CSS. Grid presisi, editorial, bersih, tenang, modern, light and dark, tanpa efek AI slop.",
+  "date": "2026-11-29",
+  "mode": "build"
+ }
+]

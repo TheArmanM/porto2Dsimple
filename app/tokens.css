@@ -1,0 +1,109 @@
+@theme static {
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.5rem);
+  --text-display: clamp(2.75rem, 5vw + 0.75rem, 4.5rem);
+  --text-section: clamp(2rem, 3vw + 1rem, 3.25rem);
+  --text-title: clamp(1.125rem, 0.6vw + 0.9rem, 1.375rem);
+  --text-lead: clamp(1.0625rem, 0.3vw + 1rem, 1.25rem);
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --color-error: oklch(52% 0.19 27);
+  --color-success: oklch(50% 0.12 150);
+  --color-paper: oklch(98.3% 0.001 106);
+  --color-paper-2: oklch(100% 0 0);
+  --color-paper-3: oklch(96.5% 0.002 106);
+  --color-ink: oklch(15.8% 0.006 280);
+  --color-ink-2: oklch(38% 0.012 280);
+  --color-muted: oklch(55% 0.014 280);
+  --color-rule: oklch(90% 0.004 280);
+  --color-accent: oklch(62% 0.19 260);
+  --color-accent-strong: oklch(52% 0.21 264);
+  --color-accent-ink: oklch(99% 0 0);
+  --color-focus: oklch(58% 0.2 260);
+  --font-display: var(--font-face, "Plus Jakarta Sans"), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-face, "Plus Jakarta Sans"), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono-face, "JetBrains Mono"), ui-monospace, SFMono-Regular, monospace;
+  --font-outlier: var(--font-mono);
+  --radius-card: 1rem;
+  --radius-panel: 1.5rem;
+  --radius-chip: 0.625rem;
+  --radius-pill: 999px;
+  --shadow-card: none;
+  --tracking-display: -0.03em;
+}
+:root {
+  color-scheme: light;
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 88px;
+  --space-4xl: 112px;
+  --dur-micro: 140ms;
+  --dur-short: 240ms;
+  --dur-long: 520ms;
+  --container: 1360px;
+  --gutter: 56px;
+  --gap-columns: 24px;
+  --section-gap-s: 72px;
+  --section-gap: 96px;
+  --section-gap-l: 120px;
+  --nav-h: 72px;
+  --display-weight: 700;
+  --rule-hair: 1px;
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+}
+[data-mode="dark"] {
+  color-scheme: dark;
+  --color-paper: oklch(15.8% 0.006 280);
+  --color-paper-2: oklch(19.8% 0.006 280);
+  --color-paper-3: oklch(24% 0.008 280);
+  --color-ink: oklch(98.3% 0.001 106);
+  --color-ink-2: oklch(83% 0.006 280);
+  --color-muted: oklch(68% 0.012 280);
+  --color-rule: oklch(29% 0.008 280);
+  --color-accent: oklch(74% 0.15 260);
+  --color-accent-strong: oklch(72% 0.16 260);
+  --color-accent-ink: oklch(15.8% 0.006 280);
+  --color-focus: oklch(76% 0.14 260);
+  --color-error: oklch(72% 0.15 27);
+  --color-success: oklch(76% 0.13 150);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-mode]) {
+    color-scheme: dark;
+    --color-paper: oklch(15.8% 0.006 280);
+    --color-paper-2: oklch(19.8% 0.006 280);
+    --color-paper-3: oklch(24% 0.008 280);
+    --color-ink: oklch(98.3% 0.001 106);
+    --color-ink-2: oklch(83% 0.006 280);
+    --color-muted: oklch(68% 0.012 280);
+    --color-rule: oklch(29% 0.008 280);
+    --color-accent: oklch(74% 0.15 260);
+    --color-accent-strong: oklch(72% 0.16 260);
+    --color-accent-ink: oklch(15.8% 0.006 280);
+    --color-focus: oklch(76% 0.14 260);
+    --color-error: oklch(72% 0.15 27);
+    --color-success: oklch(76% 0.13 150);
+  }
+}
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 88px; --gap-columns: 16px; --nav-h: 64px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 48px; --section-gap: 64px; --section-gap-l: 80px; --gap-columns: 12px; } }

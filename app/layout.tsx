@@ -1,0 +1,44 @@
+import type { Metadata } from "next";
+import { JetBrains_Mono, Plus_Jakarta_Sans } from "next/font/google";
+import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
+import "./globals.css";
+
+const face = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+  variable: "--font-face",
+});
+
+const mono = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  display: "swap",
+  variable: "--font-mono-face",
+});
+
+export const metadata: Metadata = {
+  title: "Zakaria Dwi Arman Maulana — Web, data, forensik digital",
+  description: "Portofolio pengembangan web, analisis data, dan forensik digital Zakaria Dwi Arman Maulana.",
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="id" className={`${face.variable} ${mono.variable}`} suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: 'document.documentElement.classList.add("js");try{var m=localStorage.getItem("theme");if(m==="light"||m==="dark")document.documentElement.dataset.mode=m}catch(e){}',
+          }}
+        />
+      </head>
+      <body>
+        <a className="skip" href="#main">Lewati ke konten</a>
+        <SiteHeader />
+        <main id="main">{children}</main>
+        <SiteFooter />
+      </body>
+    </html>
+  );
+}

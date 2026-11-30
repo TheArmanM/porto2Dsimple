@@ -1,0 +1,45 @@
+import type { Project } from "@/lib/types";
+
+export const projects: readonly Project[] = [
+  {
+    id: "e-pajak-dawuhan",
+    index: "01",
+    title: "Sistem Informasi e-Pajak Desa Dawuhan",
+    category: "web",
+    summary: "Aplikasi web untuk manajemen dan pencatatan pajak desa.",
+    context: "Pencatatan pajak desa perlu satu tempat yang rapi dan dapat ditelusuri.",
+    work: "Membangun alur pencatatan dan manajemen pajak desa dalam aplikasi web.",
+    tools: ["Next.js", "TypeScript", "Prisma ORM", "PostgreSQL", "Tailwind CSS"],
+  },
+  {
+    id: "forensik-cctv",
+    index: "02",
+    title: "Implementasi Forensik Digital pada CCTV",
+    category: "forensik",
+    summary: "Riset akuisisi dan analisis barang bukti digital rekaman CCTV.",
+    context: "Rekaman CCTV diperlakukan sebagai barang bukti digital.",
+    work: "Menyusun prosedur akuisisi dan analisis mengikuti ISO/IEC 27037 dan 27042.",
+    tools: ["FTK Imager", "Autopsy", "Digital Forensics Framework"],
+  },
+  {
+    id: "akila-hikeu",
+    index: "03",
+    title: "Akila Hijab & Hikeu",
+    category: "web",
+    summary: "Prototipe storefront dengan katalog produk responsif.",
+    context: "Katalog produk perlu tampil rapi di layar besar maupun kecil.",
+    work: "Membangun prototipe etalase dan katalog produk yang responsif.",
+    tools: ["Next.js", "React", "Tailwind CSS", "Framer Motion"],
+    repository: "https://github.com/TheArmanM",
+  },
+  {
+    id: "dashboard-analitik",
+    index: "04",
+    title: "Interactive Data Analytics & Business Dashboard",
+    category: "data",
+    summary: "Visualisasi kinerja dan analisis data terstruktur untuk pengambilan keputusan.",
+    context: "Data terstruktur perlu dibaca sebagai gambaran kinerja.",
+    work: "Menyiapkan visualisasi dan analisis data untuk membantu pengambilan keputusan.",
+    tools: ["PostgreSQL", "SQL", "Power BI", "Tableau", "Microsoft Excel"],
+  },
+];

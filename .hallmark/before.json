@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "at": "2026-11-29T16:00:54.778Z",
+ "scope": "page",
+ "summary": {
+  "fails": 0,
+  "reflex": 0,
+  "warns": 0
+ },
+ "files": {
+  "app/layout.tsx": {
+   "handlers": [],
+   "links": [
+    "#main"
+   ],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "main"
+   ],
+   "scripts": []
+  },
+  "app/page.tsx": {
+   "handlers": [],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [],
+   "scripts": []
+  },
+  "components/About.tsx": {
+   "handlers": [],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "tentang"
+   ],
+   "scripts": []
+  },
+  "components/Contact.tsx": {
+   "handlers": [],
+   "links": [
+    "{`mailto:${profile.email}`}",
+    "{profile.github}"
+   ],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "kontak"
+   ],
+   "scripts": []
+  },
+  "components/FocusAreas.tsx": {
+   "handlers": [],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "fokus"
+   ],
+   "scripts": []
+  },
+  "components/GeometricField.tsx": {
+   "handlers": [],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [],
+   "scripts": []
+  },
+  "components/Hero.tsx": {
+   "handlers": [],
+   "links": [
+    "#proyek",
+    "#tentang"
+   ],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "atas"
+   ],
+   "scripts": []
+  },
+  "components/ProjectIndex.tsx": {
+   "handlers": [],
+   "links": [
+    "{project.repository}"
+   ],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "proyek"
+   ],
+   "scripts": []
+  },
+  "components/RevealController.tsx": {
+   "handlers": [],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [],
+   "scripts": []
+  },
+  "components/SiteFooter.tsx": {
+   "handlers": [],
+   "links": [
+    "#atas",
+    "#kontak",
+    "#proyek"
+   ],
+   "fields": [],
+   "hooks": [],
+   "ids": [],
+   "scripts": []
+  },
+  "components/SiteHeader.tsx": {
+   "handlers": [
+    "onClick={() => setOpen((value) => !value)}",
+    "onClick={() => setOpen(false)}"
+   ],
+   "links": [
+    "#atas",
+    "{link.href}"
+   ],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "primary-navigation"
+   ],
+   "scripts": []
+  },
+  "components/ThemeToggle.tsx": {
+   "handlers": [
+    "onClick={toggle}"
+   ],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [],
+   "scripts": []
+  }
+ },
+ "wiring": {
+  "handlers": [
+   "onClick={() => setOpen((value) => !value)}",
+   "onClick={() => setOpen(false)}",
+   "onClick={toggle}"
+  ],
+  "links": [
+   "#atas",
+   "#kontak",
+   "#main",
+   "#proyek",
+   "#tentang",
+   "{`mailto:${profile.email}`}",
+   "{link.href}",
+   "{profile.github}",
+   "{project.repository}"
+  ],
+  "fields": [],
+  "hooks": [],
+  "ids": [
+   "atas",
+   "fokus",
+   "kontak",
+   "main",
+   "primary-navigation",
+   "proyek",
+   "tentang"
+  ]
+ },
+ "scripts": {},
+ "pages": {}
+}
