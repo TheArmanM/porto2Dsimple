@@ -396,3 +396,13 @@ html { scroll-behavior: smooth; }
   .hero__visual { margin-bottom: 5.5rem; }
   .hero__visual .proof-panel { left: 0.75rem; right: 0.75rem; bottom: -4.75rem; }
 }
+
+/* Perbaikan mobile: panel bukti di bawah foto, bukan menelan foto */
+@media (max-width: 40rem) {
+  .hero__visual { margin-bottom: 0; }
+  .hero__photo { aspect-ratio: 4 / 3; }
+  .hero__visual .proof-panel {
+    position: relative; left: auto; right: auto; bottom: auto;
+    margin: -3.5rem 0.75rem 0;
+  }
+}
