@@ -7,10 +7,10 @@ export function FocusAreas() {
       <div className="container">
         <div className="section-head">
           <Reveal>
-            <h2>Web, query, dan bukti digital.</h2>
+            <h2>Data dulu, general IT menyusul.</h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p>Tiga bidang ini muncul lagi di empat proyek di bawah.</p>
+            <p>Tiga bidang, urut dari yang paling sering dipakai.</p>
           </Reveal>
         </div>
         <div className="cap-grid">

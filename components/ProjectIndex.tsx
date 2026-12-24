@@ -10,9 +10,9 @@ type Filter = ProjectCategory | "semua";
 
 const filters: readonly { id: Filter; label: string }[] = [
   { id: "semua", label: "semua" },
-  { id: "web", label: "web" },
   { id: "data", label: "data" },
   { id: "forensik", label: "forensik" },
+  { id: "web", label: "web" },
 ];
 
 export function ProjectIndex() {
@@ -33,10 +33,10 @@ export function ProjectIndex() {
       <div className="container">
         <div className="section-head">
           <Reveal>
-            <h2>Dari e-Pajak sampai bukti CCTV.</h2>
+            <h2>Dari churn pelanggan sampai bukti CCTV.</h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p>Empat proyek: pajak desa, forensik rekaman, etalase, dan dashboard.</p>
+            <p>Empat proyek: dua analisis data, satu riset forensik, satu sistem web.</p>
           </Reveal>
         </div>
         <Reveal delay={0.12}>
@@ -115,13 +115,11 @@ export function ProjectIndex() {
                     <span key={tool}>{tool}</span>
                   ))}
                 </div>
-                {selected.repository && (
+                {selected.link && (
                   <p>
-                    {projects
-                      .filter((project) => project.id === selected.id && project.repository)
-                      .map((project) => (
-                        <a key={project.id} href={project.repository}>Github</a>
-                      ))}
+                    <a href={selected.link} target="_blank" rel="noreferrer">
+                      {selected.linkLabel ?? "Lihat proyek"}
+                    </a>
                   </p>
                 )}
               </div>

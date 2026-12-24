@@ -5,7 +5,8 @@ export type Profile = {
   certification: string;
   email: string;
   github: string;
-  linkedin: string | null;
+  linkedin: string;
+  instagram: string;
 };
 
 export type FocusArea = {
@@ -26,5 +27,6 @@ export type Project = {
   context: string;
   work: string;
   tools: readonly string[];
-  repository?: string;
+  link?: string;
+  linkLabel?: string;
 };

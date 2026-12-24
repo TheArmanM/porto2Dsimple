@@ -10,7 +10,7 @@ export function About() {
             <h2>S1 Informatika, DBA bersertifikat.</h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p>Pendidikan teknik informatika, sertifikasi database, dan Brebes jadi dasar kerja ini.</p>
+            <p>Lulusan Teknik Informatika yang membangun karier data dari bukti: setiap angka di portofolio ini dibuktikan lebih dari satu cara sebelum ditulis.</p>
           </Reveal>
         </div>
         <div className="background-grid">

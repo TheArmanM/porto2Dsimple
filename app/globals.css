@@ -175,3 +175,11 @@ html { scroll-behavior: smooth; }
   .icon-btn__text { display: none; }
   .footer__inner { align-items: start; }
 }
+
+/* Data-first hero additions */
+.eyebrow { font-family: var(--font-mono); font-size: var(--text-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-strong); margin-bottom: var(--space-md); }
+.proof-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); margin-top: var(--space-2xl); }
+.proof-card { display: grid; gap: var(--space-2xs); padding: var(--space-lg); border: 1px solid var(--color-rule); border-radius: var(--radius-card); background: var(--color-paper-2); }
+.proof-card__value { font-size: var(--text-2xl); font-weight: 700; letter-spacing: var(--tracking-display); color: var(--color-accent-strong); }
+.proof-card__label { font-size: var(--text-sm); color: var(--color-ink-2); }
+@media (max-width: 40rem) { .proof-strip { grid-template-columns: minmax(0, 1fr); } }

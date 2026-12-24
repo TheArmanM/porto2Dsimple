@@ -7,8 +7,8 @@ export function Contact() {
       <div className="container">
         <Reveal className="contact-panel">
           <div>
-            <h2>Email Brebes, kode di Github.</h2>
-            <p>Dua jalur ini cukup untuk melanjutkan kerja sama.</p>
+            <h2>Punya data yang belum terbaca?</h2>
+            <p>Terbuka peluang Data Analyst, remote maupun di Pulau Jawa.</p>
           </div>
           <div className="contact-links">
             <a className="contact-link" href={`mailto:${profile.email}`}>
@@ -17,7 +17,15 @@ export function Contact() {
             </a>
             <a className="contact-link" href={profile.github}>
               <span className="label">github</span>
-              <span>{profile.github}</span>
+              <span>github.com/TheArmanM</span>
+            </a>
+            <a className="contact-link" href={profile.linkedin}>
+              <span className="label">linkedin</span>
+              <span>Zakaria Dwi Arman Maulana</span>
+            </a>
+            <a className="contact-link" href={profile.instagram}>
+              <span className="label">instagram</span>
+              <span>@dwiarmanm_</span>
             </a>
           </div>
         </Reveal>
