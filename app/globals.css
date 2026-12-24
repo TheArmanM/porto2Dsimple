@@ -285,3 +285,78 @@ html { scroll-behavior: smooth; }
   .cap-card:nth-child(2), .cap-card:nth-child(3) { grid-column: span 6; }
   .contact-link { font-size: var(--text-sm); }
 }
+
+/* Harmonisasi warna: permukaan bertint aksen, tanpa blok solid hitam/putih */
+:root {
+  --surface-tint: color-mix(in oklab, var(--color-accent) 7%, var(--color-paper-2));
+  --surface-tint-strong: color-mix(in oklab, var(--color-accent) 14%, var(--color-paper-2));
+  --surface-border: color-mix(in oklab, var(--color-accent) 20%, var(--color-rule));
+}
+
+.bg-card,
+.bg-card--lead {
+  min-height: 0;
+  gap: var(--space-md);
+  background: var(--surface-tint);
+  color: var(--color-ink);
+  border-color: var(--surface-border);
+}
+.bg-card--lead { background: var(--surface-tint-strong); }
+.bg-card__value { font-size: var(--text-xl); line-height: 1.25; }
+.bg-card .label,
+.bg-card--lead .label { color: var(--color-accent-strong); opacity: 1; }
+
+.cap-card { background: var(--color-paper-2); border-color: var(--color-rule); }
+.cap-card:nth-child(1) { background: var(--surface-tint-strong); border-color: var(--surface-border); }
+
+.project-card--featured {
+  background: var(--surface-tint-strong);
+  color: var(--color-ink);
+  border-color: var(--surface-border);
+}
+.project-card--featured .project-card__summary,
+.project-card--featured .project-card__metric { color: var(--color-ink-2); }
+.project-card--featured .project-card__index { color: var(--color-muted); }
+.project-card--featured .stack-chip {
+  border-color: var(--surface-border);
+  background: var(--color-paper-2);
+  color: var(--color-ink-2);
+}
+.project-card--featured .project-card__link { color: var(--color-accent-strong); }
+
+.project-detail {
+  min-height: 0;
+  background: var(--surface-tint);
+  color: var(--color-ink);
+  border: 1px solid var(--surface-border);
+}
+.project-detail h3 { color: var(--color-ink); }
+.project-detail p { color: var(--color-ink-2); }
+.project-detail .label { color: var(--color-accent-strong); }
+.project-detail__tools span {
+  border-color: var(--surface-border);
+  background: var(--color-paper-2);
+  color: var(--color-ink-2);
+}
+.project-detail a { color: var(--color-accent-strong); }
+
+.contact-panel {
+  background: var(--surface-tint-strong);
+  color: var(--color-ink);
+  border: 1px solid var(--surface-border);
+}
+.contact-panel h2 { color: var(--color-ink); }
+.contact-panel p { color: var(--color-ink-2); }
+.contact-link {
+  color: var(--color-ink);
+  border-bottom-color: var(--surface-border);
+}
+.contact-link:hover { color: var(--color-accent-strong); }
+.contact-link .label { color: var(--color-muted); opacity: 1; }
+
+@media (max-width: 40rem) {
+  .bg-card { padding: var(--space-lg); }
+  .bg-card__value { font-size: var(--text-lg); }
+  .project-detail { padding: var(--space-lg); }
+  .contact-panel { padding: var(--space-lg); }
+}
