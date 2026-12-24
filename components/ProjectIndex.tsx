@@ -33,10 +33,11 @@ export function ProjectIndex() {
       <div className="container">
         <div className="section-head">
           <Reveal>
+            <p className="section-eyebrow">Proyek pilihan</p>
             <h2>Dari churn pelanggan sampai bukti CCTV.</h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p>Empat proyek: dua analisis data, satu riset forensik, satu sistem web.</p>
+            <p>Setiap proyek dibuka dengan masalahnya, ditutup dengan keputusan dan buktinya.</p>
           </Reveal>
         </div>
         <Reveal delay={0.12}>
@@ -63,12 +64,13 @@ export function ProjectIndex() {
           </div>
           <div className="project-grid">
             {visible.map((project) => (
-              <button
+              <article
                 key={project.id}
-                type="button"
-                className="project-card"
-                aria-pressed={selected.id === project.id}
-                onClick={() => setSelectedId(project.id)}
+                className={
+                  project.id === "analisis-churn-pelanggan"
+                    ? "project-card project-card--featured"
+                    : "project-card"
+                }
               >
                 {selected.id === project.id && (
                   <motion.span
@@ -77,20 +79,43 @@ export function ProjectIndex() {
                     transition={reduced ? { duration: 0 } : { type: "spring", stiffness: 340, damping: 32 }}
                   />
                 )}
-                <span className="project-card__top">
-                  <span className="project-card__index num">{project.index}</span>
-                  <span className="project-card__index">{project.category}</span>
-                </span>
-                <span>
-                  <span className="project-card__title">{project.title}</span>
-                  <span className="project-card__summary">{project.summary}</span>
-                </span>
-                <span className="project-card__stack">
-                  {project.tools.slice(0, 3).map((tool) => (
-                    <span className="stack-chip" key={tool}>{tool}</span>
-                  ))}
-                </span>
-              </button>
+                <button
+                  type="button"
+                  className="project-card__select"
+                  aria-pressed={selected.id === project.id}
+                  onClick={() => setSelectedId(project.id)}
+                >
+                  <span className="project-card__top">
+                    <span className="project-card__index num">{project.index}</span>
+                    <span className="project-card__index">{project.category}</span>
+                  </span>
+                  <span>
+                    <span className="project-card__title">{project.title}</span>
+                    <span className="project-card__summary">{project.summary}</span>
+                  </span>
+                  {project.metric && (
+                    <span className="project-card__metric">
+                      <span>{project.metricNote}</span>
+                      <strong className="num">{project.metric}</strong>
+                    </span>
+                  )}
+                  <span className="project-card__stack">
+                    {project.tools.slice(0, 4).map((tool) => (
+                      <span className="stack-chip" key={tool}>{tool}</span>
+                    ))}
+                  </span>
+                </button>
+                {project.link && (
+                  <a
+                    className="project-card__link"
+                    href={project.link}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    {project.linkLabel ?? "Lihat proyek"} →
+                  </a>
+                )}
+              </article>
             ))}
           </div>
           <AnimatePresence mode="wait" initial={false}>

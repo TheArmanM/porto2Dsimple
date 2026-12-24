@@ -12,6 +12,8 @@ export const projects: readonly Project[] = [
     work:
       "Churn Basic 35,8% (58 dari 162) dengan kerugian Rp2,84 juta per bulan, hampir separuh total Rp5,72 juta yang hilang. Setiap angka dibuktikan tiga cara: PivotTable Excel, query SQL, dan pandas, sampai hasilnya sama.",
     tools: ["Excel", "SQL", "Python pandas", "Power BI"],
+    metric: "35,8%",
+    metricNote: "Churn Basic tertinggi, hampir separuh uang yang hilang.",
     link: "https://github.com/TheArmanM/analisis-churn-pelanggan",
     linkLabel: "Lihat repo dan laporan",
   },
@@ -26,6 +28,8 @@ export const projects: readonly Project[] = [
     work:
       "Pendapatan Rp20,1 juta dari 156 unit terjual. Earbuds teratas dengan 44% pendapatan dan Jakarta kota teratas. Hasil PivotTable dibuktikan ulang dengan query SQL.",
     tools: ["Excel", "PivotTable", "SQL", "Power BI"],
+    metric: "Rp20,1 jt",
+    metricNote: "Earbuds teratas 44%, Jakarta kota teratas.",
     link: "https://github.com/TheArmanM/analisis-penjualan-toko-online",
     linkLabel: "Lihat repo dan laporan",
   },
@@ -39,6 +43,8 @@ export const projects: readonly Project[] = [
     work:
       "Menyusun prosedur akuisisi dan analisis mengikuti ISO/IEC 27037 dan 27042. Terbit sebagai artikel jurnal dengan saya sebagai penulis pertama, Jurnal E-Komtek Vol. 9 No. 2, 2025.",
     tools: ["FTK Imager", "Autopsy", "Digital Forensics Framework"],
+    metric: "DOI",
+    metricNote: "Artikel jurnal, penulis pertama.",
     link: "https://doi.org/10.37339/e-komtek.v9i2.2920",
     linkLabel: "Baca artikelnya (DOI)",
   },

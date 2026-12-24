@@ -40,8 +40,8 @@ export function SiteHeader() {
     <header className="topbar">
       <div className="container topbar__inner">
         <a className="wordmark" href="#atas" aria-label="Zakaria Dwi Arman Maulana, kembali ke awal">
-          <span>Zakaria Dwi</span>
-          <span>Arman Maulana</span>
+          <strong>Zakaria Dwi Arman Maulana</strong>
+          <span>dwiarman.my.id</span>
         </a>
         <nav className="nav-rail" id="primary-navigation" aria-label="Navigasi utama" data-open={open}>
           {links.map((link) => (

@@ -27,6 +27,8 @@ export type Project = {
   context: string;
   work: string;
   tools: readonly string[];
+  metric?: string;
+  metricNote?: string;
   link?: string;
   linkLabel?: string;
 };

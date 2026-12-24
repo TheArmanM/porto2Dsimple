@@ -7,6 +7,7 @@ export function FocusAreas() {
       <div className="container">
         <div className="section-head">
           <Reveal>
+            <p className="section-eyebrow">Bidang</p>
             <h2>Data dulu, general IT menyusul.</h2>
           </Reveal>
           <Reveal delay={0.08}>
