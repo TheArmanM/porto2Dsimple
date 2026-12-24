@@ -377,3 +377,22 @@ html { scroll-behavior: smooth; }
   background: var(--surface-tint-strong);
 }
 .nav-rail a[aria-current="true"] { color: var(--color-accent-strong); font-weight: 700; }
+
+/* Hero dengan foto profesional: panel bukti menimpa bawah foto */
+.hero__visual { position: relative; margin-bottom: 5rem; }
+.hero__photo {
+  display: block; width: 100%; height: auto; aspect-ratio: 4 / 5;
+  object-fit: cover; object-position: top;
+  border-radius: var(--radius-panel);
+}
+.hero__visual .proof-panel {
+  position: absolute; left: -2rem; right: 1.25rem; bottom: -4.25rem;
+  padding: var(--space-lg);
+}
+@media (max-width: 60rem) {
+  .hero__visual { max-width: 34rem; margin-inline: auto; width: 100%; }
+}
+@media (max-width: 40rem) {
+  .hero__visual { margin-bottom: 5.5rem; }
+  .hero__visual .proof-panel { left: 0.75rem; right: 0.75rem; bottom: -4.75rem; }
+}

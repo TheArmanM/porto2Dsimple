@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ProofPanel } from "@/components/ProofPanel";
 import { Reveal } from "@/components/Reveal";
 
@@ -31,7 +32,17 @@ export function Hero() {
           </Reveal>
         </div>
         <Reveal delay={0.12}>
-          <ProofPanel />
+          <div className="hero__visual">
+            <Image
+              className="hero__photo"
+              src="/dwi-arman.jpg"
+              alt="Zakaria Dwi Arman Maulana, Data Analyst dari Brebes, berjas navy dengan pose lengan bersedekap"
+              width={1080}
+              height={1350}
+              priority
+            />
+            <ProofPanel />
+          </div>
         </Reveal>
       </div>
     </section>

@@ -102,7 +102,7 @@ const schemaGraph = {
       description:
         "Data Analyst dari Brebes, Indonesia, berlatar General IT dan cybersecurity. Mengubah data mentah menjadi keputusan bisnis dengan SQL, Excel, Power BI, dan Python.",
       url: siteUrl,
-      image: `${siteUrl}/opengraph-image`,
+      image: `${siteUrl}/dwi-arman.jpg`,
       email: "mailto:zakariadwi.arman@gmail.com",
       address: {
         "@type": "PostalAddress",
