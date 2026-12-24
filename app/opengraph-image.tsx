@@ -21,7 +21,7 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: "64px 72px",
-          background: "linear-gradient(135deg, #0d1322 0%, #16233f 62%, #1d3461 100%)",
+          background: "linear-gradient(135deg, #070a18 0%, #171233 62%, #2a1a5e 100%)",
           color: "#f4f7ff",
           fontFamily: "sans-serif",
         }}
@@ -29,7 +29,7 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
             <div style={{ fontSize: 30, fontWeight: 700 }}>Zakaria Dwi Arman Maulana</div>
-            <div style={{ fontSize: 22, color: "#9db8e8" }}>dwiarman.my.id</div>
+            <div style={{ fontSize: 22, color: "#b7a8e8" }}>dwiarman.my.id</div>
           </div>
           <div
             style={{
@@ -38,7 +38,7 @@ export default function OpenGraphImage() {
               border: "1px solid rgba(157,184,232,0.55)",
               borderRadius: 999,
               fontSize: 22,
-              color: "#cfe0ff",
+              color: "#e9d5ff",
             }}
           >
             Data Analyst · Brebes, Indonesia
@@ -58,9 +58,9 @@ export default function OpenGraphImage() {
             }}
           >
             <span>Data mentah jadi</span>
-            <span style={{ color: "#7fb0ff" }}>keputusan bisnis.</span>
+            <span style={{ color: "#c084fc" }}>keputusan bisnis.</span>
           </div>
-          <div style={{ fontSize: 28, color: "#c3d2ee" }}>
+          <div style={{ fontSize: 28, color: "#d6ccf5" }}>
             SQL · Excel · Power BI · Python pandas
           </div>
         </div>
@@ -80,8 +80,8 @@ export default function OpenGraphImage() {
                 background: "rgba(255,255,255,0.05)",
               }}
             >
-              <div style={{ fontSize: 42, fontWeight: 800, color: "#7fb0ff" }}>{metric.value}</div>
-              <div style={{ fontSize: 21, color: "#c3d2ee" }}>{metric.label}</div>
+              <div style={{ fontSize: 42, fontWeight: 800, color: "#c084fc" }}>{metric.value}</div>
+              <div style={{ fontSize: 21, color: "#d6ccf5" }}>{metric.label}</div>
             </div>
           ))}
         </div>

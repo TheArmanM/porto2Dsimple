@@ -21,11 +21,11 @@ function subscribe(onChange: () => void) {
 function getSnapshot(): Mode {
   const mode = document.documentElement.dataset.mode;
   if (mode === "dark" || mode === "light") return mode;
-  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  return "dark";
 }
 
 function getServerSnapshot(): Mode {
-  return "light";
+  return "dark";
 }
 
 export function ThemeToggle() {

@@ -180,8 +180,8 @@ const schemaGraph = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f7f5" },
-    { media: "(prefers-color-scheme: dark)", color: "#101318" },
+    { media: "(prefers-color-scheme: light)", color: "#f4f2ff" },
+    { media: "(prefers-color-scheme: dark)", color: "#070a18" },
   ],
 };
 
@@ -191,7 +191,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: 'document.documentElement.classList.add("js");try{var m=localStorage.getItem("theme");if(m==="light"||m==="dark")document.documentElement.dataset.mode=m}catch(e){}',
+            __html: 'document.documentElement.classList.add("js");try{var m=localStorage.getItem("theme");document.documentElement.dataset.mode=(m==="light"||m==="dark")?m:"dark"}catch(e){}',
           }}
         />
       </head>
