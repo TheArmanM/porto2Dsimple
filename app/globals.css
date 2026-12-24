@@ -406,3 +406,9 @@ html { scroll-behavior: smooth; }
     margin: -3.5rem 0.75rem 0;
   }
 }
+
+/* Lebar menengah dan mode desktop di HP: hero menumpuk, foto tidak tertutup panel */
+@media (max-width: 68rem) {
+  .hero__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+  .hero__visual { max-width: 34rem; margin-inline: auto; width: 100%; }
+}
