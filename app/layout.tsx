@@ -18,7 +18,7 @@ const mono = JetBrains_Mono({
   variable: "--font-mono-face",
 });
 
-const siteUrl = "https://simpleporto.vercel.app";
+const siteUrl = "https://dwiarman.my.id";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

@@ -3,7 +3,7 @@
 Web portofolio pribadi Zakaria Dwi Arman Maulana, Data Analyst dari Brebes, Indonesia,
 berlatar General IT dan cybersecurity.
 
-Tayang di https://simpleporto.vercel.app
+Tayang di https://dwiarman.my.id
 
 ## Isi
 
