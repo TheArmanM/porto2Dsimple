@@ -17,11 +17,11 @@ export function Skills() {
           <Reveal>
             <p className="section-eyebrow">Keahlian</p>
             <h2>
-              Alat yang saya pakai, <span className="grad-text">level apa adanya.</span>
+              Alat yang saya gunakan, <span className="grad-text">levelnya apa adanya.</span>
             </h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p>Tidak ada persen karangan. Setiap level di bawah punya buktinya di proyek portofolio.</p>
+            <p>Levelnya saya tulis sesuai yang sudah terbukti di proyek, bukan perkiraan.</p>
           </Reveal>
         </div>
         <div className="skill-grid">

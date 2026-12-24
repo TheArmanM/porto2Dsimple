@@ -57,14 +57,14 @@ export const metadata: Metadata = {
     siteName: "Portofolio Zakaria Dwi Arman Maulana",
     title: "Zakaria Dwi Arman Maulana | Data Analyst",
     description:
-      "Data mentah jadi keputusan bisnis. Proyek analisis churn dan penjualan dengan SQL, Excel, Power BI, dan Python.",
+      "Portofolio Data Analyst dari Brebes. Analisis churn 300 pelanggan dan penjualan toko online dengan SQL, Excel, Power BI, dan Python.",
   },
   twitter: {
     card: "summary_large_image",
     creator: "@dwiarmanm_",
     title: "Zakaria Dwi Arman Maulana | Data Analyst",
     description:
-      "Data mentah jadi keputusan bisnis. Proyek analisis churn dan penjualan dengan SQL, Excel, Power BI, dan Python.",
+      "Portofolio Data Analyst dari Brebes. Analisis churn 300 pelanggan dan penjualan toko online dengan SQL, Excel, Power BI, dan Python.",
   },
   robots: {
     index: true,
@@ -108,7 +108,7 @@ const schemaGraph = {
       alternateName: "Dwi Arman",
       jobTitle: "Data Analyst",
       description:
-        "Data Analyst dari Brebes, Indonesia, berlatar General IT dan cybersecurity. Mengubah data mentah menjadi keputusan bisnis dengan SQL, Excel, Power BI, dan Python.",
+        "Data Analyst dari Brebes, Indonesia, berlatar General IT dan cybersecurity. Menganalisis data dengan SQL, Excel, Power BI, dan Python.",
       url: siteUrl,
       image: `${siteUrl}/dwi-arman.jpg`,
       email: "mailto:zakariadwi.arman@gmail.com",

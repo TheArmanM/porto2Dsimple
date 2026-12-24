@@ -8,10 +8,10 @@ export function FocusAreas() {
         <div className="section-head">
           <Reveal>
             <p className="section-eyebrow">Bidang</p>
-            <h2>Data dulu, general IT menyusul.</h2>
+            <h2>Tiga bidang yang saya tekuni.</h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p>Tiga bidang, urut dari yang paling sering dipakai.</p>
+            <p>Analisis data yang utama. Dua bidang lain adalah latar pendukung dari kuliah dan magang.</p>
           </Reveal>
         </div>
         <div className="cap-grid">

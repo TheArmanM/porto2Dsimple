@@ -7,8 +7,8 @@ export function Contact() {
       <div className="container">
         <Reveal className="contact-panel">
           <div>
-            <h2>Punya data yang belum terbaca?</h2>
-            <p>Terbuka peluang Data Analyst, remote maupun di Pulau Jawa.</p>
+            <h2>Hubungi saya.</h2>
+            <p>Saya terbuka untuk peluang Data Analyst, remote maupun di Pulau Jawa, dan bisa mulai segera.</p>
           </div>
           <div className="contact-links">
             <a className="contact-link" href={`mailto:${profile.email}`}>

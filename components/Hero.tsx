@@ -7,7 +7,7 @@ const stats = [
   { value: "26,3%", label: "churn keseluruhan" },
   { value: "Rp5,72 jt", label: "pendapatan hilang / bulan" },
   { value: "3 cara", label: "angka dibuktikan ulang" },
-  { value: "2 + 1", label: "proyek data + jurnal DOI" },
+  { value: "DOI", label: "artikel jurnal, penulis pertama" },
 ] as const;
 
 export function Hero() {
@@ -29,8 +29,9 @@ export function Hero() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="hero__sentence">
-              Saya mengubah data yang berantakan jadi temuan yang bisa ditindaklanjuti, dengan SQL,
-              Excel, Power BI, dan Python. Latar saya General IT, cybersecurity, dan pengembangan web.
+              Saya membersihkan dan menganalisis data dengan SQL, Excel, Power BI, dan Python, lalu
+              menuliskan temuannya supaya bisa dipakai mengambil keputusan. Latar saya General IT,
+              cybersecurity, dan pengembangan web.
             </p>
           </Reveal>
           <Reveal delay={0.18}>

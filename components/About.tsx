@@ -7,10 +7,10 @@ export function About() {
       <div className="container">
         <div className="section-head">
           <Reveal>
-            <h2>S1 Informatika, DBA bersertifikat.</h2>
+            <h2>S1 Teknik Informatika, sertifikasi BNSP.</h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p>Lulusan Teknik Informatika yang membangun karier data dari bukti: setiap angka di portofolio ini dibuktikan lebih dari satu cara sebelum ditulis.</p>
+            <p>Saya lulusan Teknik Informatika Universitas Muhammadiyah Purwokerto. Dua proyek data di bawah saya kerjakan dari data mentah sampai laporan, dan angka kuncinya saya hitung ulang dengan cara kedua sebelum ditulis.</p>
           </Reveal>
         </div>
         <div className="background-grid">

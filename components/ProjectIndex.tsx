@@ -34,10 +34,10 @@ export function ProjectIndex() {
         <div className="section-head">
           <Reveal>
             <p className="section-eyebrow">Proyek pilihan</p>
-            <h2>Dari churn pelanggan sampai bukti CCTV.</h2>
+            <h2>Proyek yang bisa dibuka dan dicek.</h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p>Setiap proyek dibuka dengan masalahnya, ditutup dengan keputusan dan buktinya.</p>
+            <p>Dua proyek data, satu artikel jurnal forensik, dan satu aplikasi web desa. Klik kartunya untuk melihat konteks dan hasilnya.</p>
           </Reveal>
         </div>
         <Reveal delay={0.12}>

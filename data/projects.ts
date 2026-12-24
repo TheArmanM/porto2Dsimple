@@ -6,7 +6,7 @@ export const projects: readonly Project[] = [
     index: "01",
     title: "Analisis Churn Pelanggan",
     category: "data",
-    summary: "Kenapa pelanggan Basic paling banyak kabur, dan segmen mana yang diselamatkan dulu.",
+    summary: "Kenapa pelanggan Basic paling banyak kabur, dan segmen mana yang diselamatkan dulu?",
     context:
       "310 baris data pelanggan layanan langganan digital dibersihkan jadi 300, lalu churn dihitung per segmen dengan penyebutnya masing-masing.",
     work:
@@ -22,7 +22,7 @@ export const projects: readonly Project[] = [
     index: "02",
     title: "Analisis Penjualan Toko Online",
     category: "data",
-    summary: "Data penjualan kotor dibersihkan, lalu dibaca pola produk dan kotanya.",
+    summary: "52 transaksi dibersihkan jadi 48, lalu produk dan kota terlarisnya dihitung.",
     context:
       "52 baris transaksi mentah mengandung data ganda dan kosong, dibersihkan jadi 48 baris yang layak dianalisis.",
     work:
@@ -39,7 +39,7 @@ export const projects: readonly Project[] = [
     title: "Forensik Digital pada CCTV",
     category: "forensik",
     summary: "Akuisisi dan analisis barang bukti rekaman CCTV mengikuti standar internasional.",
-    context: "Rekaman CCTV diperlakukan sebagai barang bukti digital yang harus terjaga keutuhannya.",
+    context: "Rekaman CCTV harus dijaga keutuhannya sejak diambil, supaya layak dipakai sebagai barang bukti.",
     work:
       "Menyusun prosedur akuisisi dan analisis mengikuti ISO/IEC 27037 dan 27042. Terbit sebagai artikel jurnal dengan saya sebagai penulis pertama, Jurnal E-Komtek Vol. 9 No. 2, 2025.",
     tools: ["FTK Imager", "Autopsy", "Digital Forensics Framework"],
@@ -53,9 +53,9 @@ export const projects: readonly Project[] = [
     index: "04",
     title: "Sistem Informasi e-Pajak Desa Dawuhan",
     category: "web",
-    summary: "Aplikasi web untuk manajemen dan pencatatan pajak desa.",
-    context: "Pencatatan pajak desa perlu satu tempat yang rapi dan dapat ditelusuri.",
-    work: "Membangun alur pencatatan dan manajemen pajak desa dalam aplikasi web.",
+    summary: "Aplikasi pencatatan pajak desa berbasis Next.js dan PostgreSQL.",
+    context: "Proyek web untuk mencatat dan mengelola data pajak tingkat desa.",
+    work: "Dibangun dengan Next.js, TypeScript, Prisma ORM, dan PostgreSQL.",
     tools: ["Next.js", "TypeScript", "Prisma ORM", "PostgreSQL", "Tailwind CSS"],
   },
 ];
