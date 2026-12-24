@@ -360,3 +360,20 @@ html { scroll-behavior: smooth; }
   .project-detail { padding: var(--space-lg); }
   .contact-panel { padding: var(--space-lg); }
 }
+
+/* Keadaan aktif biru mengikuti tema; perbaiki pil aktif yang tertimpa aturan span */
+.filter-btn > .filter-active {
+  position: absolute; inset: 0; z-index: 0;
+  border-radius: var(--radius-pill);
+  background: var(--color-accent-strong);
+}
+.filter-btn[aria-selected="true"] > span:last-child {
+  color: var(--color-accent-ink);
+  font-weight: 700;
+}
+.nav-rail a > .nav-active {
+  position: absolute; inset: 0; z-index: 0;
+  border-radius: var(--radius-pill);
+  background: var(--surface-tint-strong);
+}
+.nav-rail a[aria-current="true"] { color: var(--color-accent-strong); font-weight: 700; }
