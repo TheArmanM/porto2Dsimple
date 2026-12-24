@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { JetBrains_Mono, Plus_Jakarta_Sans } from "next/font/google";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -36,6 +36,11 @@ export const metadata: Metadata = {
     "Brebes",
   ],
   authors: [{ name: "Zakaria Dwi Arman Maulana", url: siteUrl }],
+  creator: "Zakaria Dwi Arman Maulana",
+  publisher: "Zakaria Dwi Arman Maulana",
+  applicationName: "Portofolio Zakaria Dwi Arman Maulana",
+  category: "technology",
+  referrer: "origin-when-cross-origin",
   alternates: { canonical: "/" },
   openGraph: {
     type: "profile",
@@ -47,36 +52,136 @@ export const metadata: Metadata = {
       "Data mentah jadi keputusan bisnis. Proyek analisis churn dan penjualan dengan SQL, Excel, Power BI, dan Python.",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
+    creator: "@dwiarmanm_",
     title: "Zakaria Dwi Arman Maulana | Data Analyst",
     description:
       "Data mentah jadi keputusan bisnis. Proyek analisis churn dan penjualan dengan SQL, Excel, Power BI, dan Python.",
   },
-  robots: { index: true, follow: true },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
 };
 
-const personSchema = {
+const personId = `${siteUrl}/#person`;
+
+const schemaGraph = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Zakaria Dwi Arman Maulana",
-  jobTitle: "Data Analyst",
-  url: siteUrl,
-  email: "mailto:zakariadwi.arman@gmail.com",
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Brebes",
-    addressRegion: "Jawa Tengah",
-    addressCountry: "ID",
-  },
-  alumniOf: {
-    "@type": "CollegeOrUniversity",
-    name: "Universitas Muhammadiyah Purwokerto",
-  },
-  knowsAbout: ["Data Analysis", "SQL", "Microsoft Excel", "Power BI", "Python", "Cybersecurity"],
-  sameAs: [
-    "https://github.com/TheArmanM",
-    "https://www.linkedin.com/in/zakaria-dwi-arman-maulana-5229a82ba/",
-    "https://www.instagram.com/dwiarmanm_/",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
+      url: siteUrl,
+      name: "Portofolio Zakaria Dwi Arman Maulana",
+      inLanguage: "id-ID",
+      publisher: { "@id": personId },
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": `${siteUrl}/#profile`,
+      url: siteUrl,
+      name: "Zakaria Dwi Arman Maulana | Data Analyst",
+      inLanguage: "id-ID",
+      isPartOf: { "@id": `${siteUrl}/#website` },
+      mainEntity: { "@id": personId },
+    },
+    {
+      "@type": "Person",
+      "@id": personId,
+      name: "Zakaria Dwi Arman Maulana",
+      alternateName: "Dwi Arman",
+      jobTitle: "Data Analyst",
+      description:
+        "Data Analyst dari Brebes, Indonesia, berlatar General IT dan cybersecurity. Mengubah data mentah menjadi keputusan bisnis dengan SQL, Excel, Power BI, dan Python.",
+      url: siteUrl,
+      image: `${siteUrl}/opengraph-image`,
+      email: "mailto:zakariadwi.arman@gmail.com",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Brebes",
+        addressRegion: "Jawa Tengah",
+        addressCountry: "ID",
+      },
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: "Universitas Muhammadiyah Purwokerto",
+      },
+      hasCredential: {
+        "@type": "EducationalOccupationalCredential",
+        name: "BNSP Database Administrator",
+        credentialCategory: "certification",
+        recognizedBy: { "@type": "Organization", name: "Badan Nasional Sertifikasi Profesi" },
+      },
+      knowsLanguage: ["id", "en"],
+      knowsAbout: [
+        "Data Analysis",
+        "SQL",
+        "Microsoft Excel",
+        "Power BI",
+        "Python pandas",
+        "Data Cleaning",
+        "Data Visualization",
+        "Churn Analysis",
+        "Cybersecurity",
+        "Digital Forensics",
+      ],
+      sameAs: [
+        "https://github.com/TheArmanM",
+        "https://www.linkedin.com/in/zakaria-dwi-arman-maulana-5229a82ba/",
+        "https://www.instagram.com/dwiarmanm_/",
+      ],
+    },
+    {
+      "@type": "ItemList",
+      name: "Proyek pilihan Zakaria Dwi Arman Maulana",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          item: {
+            "@type": "CreativeWork",
+            name: "Analisis Churn Pelanggan",
+            url: "https://github.com/TheArmanM/analisis-churn-pelanggan",
+            author: { "@id": personId },
+          },
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          item: {
+            "@type": "CreativeWork",
+            name: "Analisis Penjualan Toko Online",
+            url: "https://github.com/TheArmanM/analisis-penjualan-toko-online",
+            author: { "@id": personId },
+          },
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          item: {
+            "@type": "ScholarlyArticle",
+            name: "Digital Forensics Implementation on CCTV Using ISO/IEC 27037 and ISO/IEC 27042",
+            url: "https://doi.org/10.37339/e-komtek.v9i2.2920",
+            author: { "@id": personId },
+          },
+        },
+      ],
+    },
+  ],
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f7f7f5" },
+    { media: "(prefers-color-scheme: dark)", color: "#101318" },
   ],
 };
 
@@ -94,7 +199,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <a className="skip" href="#main">Lewati ke konten</a>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraph) }}
         />
         <SiteHeader />
         <main id="main">{children}</main>
