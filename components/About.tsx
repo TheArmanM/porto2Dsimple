@@ -1,6 +1,7 @@
 import { profile } from "@/data/profile";
 import { Reveal } from "@/components/Reveal";
 
+
 export function About() {
   return (
     <section className="section section--tight" id="tentang">
@@ -10,7 +11,7 @@ export function About() {
             <h2>S1 Teknik Informatika, sertifikasi BNSP.</h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p>Saya lulusan Teknik Informatika Universitas Muhammadiyah Purwokerto. Dua proyek data di bawah saya kerjakan dari data mentah sampai laporan, dan angka kuncinya saya hitung ulang dengan cara kedua sebelum ditulis.</p>
+            <p>Saya lulusan Teknik Informatika Universitas Muhammadiyah Purwokerto. Tiga proyek data di bawah saya kerjakan dari data mentah sampai laporan, dan angka kuncinya saya hitung ulang dengan cara kedua sebelum ditulis.</p>
           </Reveal>
         </div>
         <div className="background-grid">
@@ -31,3 +32,4 @@ export function About() {
     </section>
   );
 }
+
