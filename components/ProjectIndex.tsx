@@ -55,100 +55,95 @@ export function ProjectIndex() {
                   <motion.span
 
                   layoutId={reduced ? undefined : "filter-pill"}
-                  className="filter-btn__pill"
+                  className="filter-pill"
                   transition={transition}
                 />
               )}
-              <span className="filter-btn__label">{item.label}</span>
+              <span>{item.label}</span>
             </button>
           ))}
         </div>
       </Reveal>
-      <div className="project-grid" role="tablist" aria-label="Daftar proyek">
-        {visible.map((project) => (
-          <article
-            key={project.id}
-            className={`project-card${selected.id === project.id ? " is-active" : ""}`}
-          >
-            <button
-              type="button"
-              className="project-card__main"
-              role="tab"
-              aria-selected={selected.id === project.id}
-              onClick={() => setSelectedId(project.id)}
-            >
-              <span className="project-card__top">
-                <span className="num">{project.index}</span>
-                <span className="label">{project.category}</span>
-              </span>
-              <span className="project-card__title">{project.title}</span>
-              <span className="project-card__summary">{project.summary}</span>
-              {selected.id === project.id ? (
-                <motion.span
-                  layoutId={reduced ? undefined : "project-active-line"}
-                  className="project-card__line"
-                  aria-hidden="true"
-                />
-              ) : null}
-              {project.metric && (
-                <span className="project-card__metric">
-                  <span>{project.metricNote}</span>
-                  <strong className="num">{project.metric}</strong>
-                </span>
-              )}
-              <span className="project-card__stack">
-                {project.tools.slice(0, 4).map((tool) => (
-                  <span className="stack-chip" key={tool}>{tool}</span>
-                ))}
-              </span>
-            </button>
-            {project.link && (
-              <a
-                className="project-card__link"
-                href={project.link}
-                target="_blank"
-                rel="noreferrer"
+
+      <Reveal delay={0.16} className="work">
+        <div className="work-list">
+          {visible.map((project) => {
+            const active = project.id === selected.id;
+            return (
+              <div
+                className={`work-row${active ? " is-active" : ""}`}
+                key={project.id}
+                onMouseEnter={() => setSelectedId(project.id)}
               >
-                {project.linkLabel ?? "Lihat proyek"} →
-              </a>
-            )}
-          </article>
-        ))}
-      </div>
-      <AnimatePresence mode="wait" initial={false}>
-        <motion.div
-          key={selected.id}
-          className="project-detail"
-          role="tabpanel"
-          initial={reduced ? false : { opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={reduced ? { opacity: 1 } : { opacity: 0, y: -10 }}
-          transition={transition}
-        >
-          <div>
-            <h3>{selected.title}</h3>
-            <p>{selected.context}</p>
-            <p>{selected.work}</p>
-          </div>
-          <div>
-            <span className="label">alat</span>
-            <div className="project-detail__tools">
-              {selected.tools.map((tool) => (
-                <span key={tool}>{tool}</span>
-              ))}
-            </div>
-            {selected.link && (
-              <p>
-                <a href={selected.link} target="_blank" rel="noreferrer">
-                  {selected.linkLabel ?? "Lihat proyek"}
-                </a>
-              </p>
-            )}
-          </div>
-        </motion.div>
-      </AnimatePresence>
-    </Reveal>
-  </div>
-</section>
+                <button
+                  type="button"
+                  className="work-row__btn"
+                  onClick={() => setSelectedId(project.id)}
+                  aria-pressed={active}
+                >
+                  <span className="work-num num">{project.index}</span>
+                  <span className="work-main">
+                    <span className="work-title">{project.title}</span>
+                    <span className="work-sub">{project.summary}</span>
+                  </span>
+                  <span className="work-side">
+                    <span className="work-meta">{project.category}</span>
+                    <span className="work-arrow" aria-hidden="true">
+                      ↗
+                    </span>
+                  </span>
+                </button>
+                {project.link ? (
+                  <a
+                    className="work-link"
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {project.linkLabel ?? "Lihat proyek"} ↗
+                  </a>
+                ) : null}
+              </div>
+            );
+          })}
+        </div>
+
+        <div className="work-panel">
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={selected.id}
+              initial={reduced ? false : { opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={reduced ? { opacity: 0 } : { opacity: 0, y: -8 }}
+              transition={transition}
+            >
+              <p className="work-panel__label">Detail proyek {selected.index}</p>
+              {selected.metric ? (
+                <p className="work-metric num">{selected.metric}</p>
+              ) : null}
+              {selected.metricNote ? (
+                <p className="work-metric-note">{selected.metricNote}</p>
+              ) : null}
+              <div className="work-body">
+                <p>
+                  <strong>Konteks.</strong> {selected.context}
+                </p>
+                <p>
+                  <strong>Yang dikerjakan.</strong> {selected.work}
+                </p>
+              </div>
+              <div className="work-tags">
+                {selected.tools.map((tool) => (
+                  <span className="tag" key={tool}>
+                    {tool}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
+          </AnimatePresence>
+        </div>
+      </Reveal>
+    </div>
+  </section>
   );
 }
