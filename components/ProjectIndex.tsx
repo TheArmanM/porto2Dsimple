@@ -53,3 +53,102 @@ export function ProjectIndex() {
               >
                 {filter === item.id && (
                   <motion.span
+
+                  layoutId={reduced ? undefined : "filter-pill"}
+                  className="filter-btn__pill"
+                  transition={transition}
+                />
+              )}
+              <span className="filter-btn__label">{item.label}</span>
+            </button>
+          ))}
+        </div>
+      </Reveal>
+      <div className="project-grid" role="tablist" aria-label="Daftar proyek">
+        {visible.map((project) => (
+          <article
+            key={project.id}
+            className={`project-card${selected.id === project.id ? " is-active" : ""}`}
+          >
+            <button
+              type="button"
+              className="project-card__main"
+              role="tab"
+              aria-selected={selected.id === project.id}
+              onClick={() => setSelectedId(project.id)}
+            >
+              <span className="project-card__top">
+                <span className="num">{project.index}</span>
+                <span className="label">{project.category}</span>
+              </span>
+              <span className="project-card__title">{project.title}</span>
+              <span className="project-card__summary">{project.summary}</span>
+              {selected.id === project.id ? (
+                <motion.span
+                  layoutId={reduced ? undefined : "project-active-line"}
+                  className="project-card__line"
+                  aria-hidden="true"
+                />
+              ) : null}
+              {project.metric && (
+                <span className="project-card__metric">
+                  <span>{project.metricNote}</span>
+                  <strong className="num">{project.metric}</strong>
+                </span>
+              )}
+              <span className="project-card__stack">
+                {project.tools.slice(0, 4).map((tool) => (
+                  <span className="stack-chip" key={tool}>{tool}</span>
+                ))}
+              </span>
+            </button>
+            {project.link && (
+              <a
+                className="project-card__link"
+                href={project.link}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {project.linkLabel ?? "Lihat proyek"} →
+              </a>
+            )}
+          </article>
+        ))}
+      </div>
+      <AnimatePresence mode="wait" initial={false}>
+        <motion.div
+          key={selected.id}
+          className="project-detail"
+          role="tabpanel"
+          initial={reduced ? false : { opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={reduced ? { opacity: 1 } : { opacity: 0, y: -10 }}
+          transition={transition}
+        >
+          <div>
+            <h3>{selected.title}</h3>
+            <p>{selected.context}</p>
+            <p>{selected.work}</p>
+          </div>
+          <div>
+            <span className="label">alat</span>
+            <div className="project-detail__tools">
+              {selected.tools.map((tool) => (
+                <span key={tool}>{tool}</span>
+              ))}
+            </div>
+            {selected.link && (
+              <p>
+                <a href={selected.link} target="_blank" rel="noreferrer">
+                  {selected.linkLabel ?? "Lihat proyek"}
+                </a>
+              </p>
+            )}
+          </div>
+        </motion.div>
+      </AnimatePresence>
+    </Reveal>
+  </div>
+</section>
+  );
+}
