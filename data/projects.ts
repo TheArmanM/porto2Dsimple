@@ -1,5 +1,6 @@
 import type { Project } from "@/lib/types";
 
+
 export const projects: readonly Project[] = [
   {
     id: "analisis-churn-pelanggan",
@@ -18,8 +19,24 @@ export const projects: readonly Project[] = [
     linkLabel: "Lihat repo dan laporan",
   },
   {
-    id: "analisis-penjualan-toko-online",
+    id: "analisis-kinerja-cabang",
     index: "02",
+    title: "Analisis Kinerja Penjualan dan Target Cabang",
+    category: "data",
+    summary: "2.245 transaksi bersih dari 5 cabang selama 2025, pencapaian target 100,78%.",
+    context:
+      "2.245 transaksi bersih dari 5 cabang selama 2025 dianalisis untuk melihat pencapaian target dan kinerja tiap cabang.",
+    work:
+      "Pencapaian target 100,78%. Surabaya pendapatan terbesar Rp326,3 juta dengan margin rate terendah 12,14%, sejalan diskon rata-rata 14,07%, dan Brebes pencapaian terendah 89,41%. Diverifikasi dengan Excel, SQL, dan Python pandas, lalu disajikan dalam dashboard Power BI dua halaman.",
+    tools: ["Excel", "SQL", "Python pandas", "Power BI"],
+    metric: "100,78%",
+    metricNote: "Pencapaian target 2025, Brebes terendah 89,41%.",
+    link: "https://github.com/TheArmanM/analisis-kinerja-cabang",
+    linkLabel: "Lihat repo dan laporan",
+  },
+  {
+    id: "analisis-penjualan-toko-online",
+    index: "03",
     title: "Analisis Penjualan Toko Online",
     category: "data",
     summary: "52 transaksi dibersihkan jadi 48, lalu produk dan kota terlarisnya dihitung.",
@@ -35,13 +52,13 @@ export const projects: readonly Project[] = [
   },
   {
     id: "forensik-cctv",
-    index: "03",
+    index: "04",
     title: "Forensik Digital pada CCTV",
     category: "forensik",
     summary: "Akuisisi dan analisis barang bukti rekaman CCTV mengikuti standar internasional.",
     context: "Rekaman CCTV harus dijaga keutuhannya sejak diambil, supaya layak dipakai sebagai barang bukti.",
     work:
-      "Menyusun prosedur akuisisi dan analisis mengikuti ISO/IEC 27037 dan 27042. Terbit sebagai artikel jurnal dengan saya sebagai penulis pertama, Jurnal E-Komtek Vol. 9 No. 2, 2025.",
+      "Menyusun prosedur akuisisi dan analisis mengikuti ISO/IEC 27037 dan 27042. Terbit sebagai artikel jurnal.",
     tools: ["FTK Imager", "Autopsy", "Digital Forensics Framework"],
     metric: "DOI",
     metricNote: "Artikel jurnal, penulis pertama.",
@@ -50,7 +67,7 @@ export const projects: readonly Project[] = [
   },
   {
     id: "e-pajak-dawuhan",
-    index: "04",
+    index: "05",
     title: "Sistem Informasi e-Pajak Desa Dawuhan",
     category: "web",
     summary: "Aplikasi pencatatan pajak desa berbasis Next.js dan PostgreSQL.",
@@ -59,3 +76,4 @@ export const projects: readonly Project[] = [
     tools: ["Next.js", "TypeScript", "Prisma ORM", "PostgreSQL", "Tailwind CSS"],
   },
 ];
+
