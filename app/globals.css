@@ -624,3 +624,16 @@ body {
 @media (max-width: 40rem) {
   .location-map iframe { aspect-ratio: 4 / 3; min-height: 240px; }
 }
+
+/* Hero tools strip */
+.hero__tools { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: var(--space-md); list-style: none; margin: 0; }
+.hero__tool { display: grid; justify-items: center; align-content: start; gap: var(--space-xs); text-align: center; }
+.hero__tool img, .hero__tool svg { width: 40px; height: 40px; object-fit: contain; }
+.hero__tool span { font-size: var(--text-xs); line-height: 1.35; color: var(--color-ink-2); overflow-wrap: anywhere; }
+@media (max-width: 60rem) {
+  .hero__tools { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (max-width: 40rem) {
+  .hero__tools { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg) var(--space-sm); }
+  .hero__tool img, .hero__tool svg { width: 36px; height: 36px; }
+}
