@@ -28,13 +28,27 @@ export function About() {
               />
             </figure>
           </Reveal>
-          <Reveal className="bg-card" delay={0.08}>
+          <Reveal className="bg-card bg-card--edu" delay={0.08}>
             <span className="label">pendidikan</span>
             <span className="bg-card__value">{profile.degree}</span>
+            <a
+              className="bg-card__link"
+              href="https://www.google.com/maps/search/?api=1&query=Universitas+Muhammadiyah+Purwokerto"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Buka Universitas Muhammadiyah Purwokerto di Google Maps"
+            />
           </Reveal>
-          <Reveal className="bg-card" delay={0.16}>
+          <Reveal className="bg-card bg-card--cert" delay={0.16}>
             <span className="label">sertifikasi</span>
             <span className="bg-card__value">{profile.certification}</span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              className="bg-card__logo"
+              src="https://bnsp.go.id/assets/logo/logo.png"
+              alt="Logo BNSP, Badan Nasional Sertifikasi Profesi"
+              loading="lazy"
+            />
           </Reveal>
         </div>
       </div>
