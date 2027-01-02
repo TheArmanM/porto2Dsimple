@@ -614,3 +614,13 @@ body {
   .work-panel { margin: 0 var(--space-md) var(--space-md); padding: var(--space-md); }
   .work-metric-note { display: block; margin: var(--space-2xs) 0 0; }
 }
+
+/* Location map (Contact) */
+.location-map { grid-column: 1 / -1; display: grid; gap: var(--space-sm); margin: 0; }
+.location-map figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2xs) var(--space-sm); }
+.location-map figcaption span { font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-muted); }
+.location-map figcaption strong { font-size: var(--text-base); color: var(--color-ink); }
+.location-map iframe { width: 100%; aspect-ratio: 16 / 9; min-height: 280px; border: 1px solid var(--color-rule); border-radius: var(--radius-card); background: var(--color-paper-2); filter: saturate(0.75) contrast(0.95); }
+@media (max-width: 40rem) {
+  .location-map iframe { aspect-ratio: 4 / 3; min-height: 240px; }
+}
