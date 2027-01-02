@@ -48,6 +48,7 @@ export function About() {
               src="https://bnsp.go.id/assets/logo/logo.png"
               alt="Logo BNSP, Badan Nasional Sertifikasi Profesi"
               loading="lazy"
+              referrerPolicy="no-referrer"
             />
           </Reveal>
         </div>
