@@ -28,19 +28,6 @@ export function Contact() {
               <span>@dwiarmanm_ ↗</span>
             </a>
           </div>
-          <figure className="location-map">
-            <figcaption>
-              <span>Lokasi</span>
-              <strong>Kabupaten Brebes, Jawa Tengah</strong>
-            </figcaption>
-            <iframe
-              title="Peta Kabupaten Brebes, Jawa Tengah"
-              src="https://www.google.com/maps?q=Kabupaten+Brebes,+Jawa+Tengah&z=9&output=embed"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-            />
-          </figure>
         </Reveal>
       </div>
     </section>
