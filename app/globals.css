@@ -642,3 +642,6 @@ body {
 .location-map--card { margin-top: var(--space-md); }
 .location-map--card iframe { height: 180px; min-height: 0; aspect-ratio: auto; }
 .hero__tools { margin-top: var(--space-lg); }
+
+/* Dark neon treatment for the location-card map */
+.location-map--card iframe { filter: invert(90%) hue-rotate(180deg) saturate(0.65) brightness(0.92) contrast(0.95); }
