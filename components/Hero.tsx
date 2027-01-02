@@ -3,9 +3,9 @@ import { profile } from "@/data/profile";
 import { Reveal } from "@/components/Reveal";
 
 const stats = [
-  { value: "300", label: "pelanggan dianalisis" },
-  { value: "26,3%", label: "churn keseluruhan" },
-  { value: "Rp5,72 jt", label: "pendapatan hilang / bulan" },
+  { value: "3", label: "proyek data, bisa dibuka dan dicek" },
+  { value: "2.245", label: "transaksi cabang dianalisis" },
+  { value: "35,8%", label: "churn Basic, segmen prioritas" },
   { value: "3 cara", label: "angka dibuktikan ulang" },
   { value: "DOI", label: "artikel jurnal, penulis pertama" },
 ] as const;
