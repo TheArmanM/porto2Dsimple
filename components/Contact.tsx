@@ -1,31 +1,31 @@
-import { site } from "@/data/site";
+import { profile } from "@/data/profile";
 import { Reveal } from "@/components/Reveal";
 
 export function Contact() {
   return (
-    <section className="section section--contact" id="kontak">
+    <section className="section section--tight" id="kontak">
       <div className="container">
         <Reveal className="contact-panel">
           <div>
-            <p className="section-eyebrow">Kontak</p>
-            <h2>Hubungi saya</h2>
-            <p>
-              Terbuka untuk posisi analis data, proyek lepas, atau diskusi soal
-              analisis. Email cara tercepat; balas biasanya satu hari kerja.
-            </p>
+            <h2>Hubungi saya.</h2>
+            <p>Saya terbuka untuk peluang Data Analyst, remote maupun di Pulau Jawa, dan bisa mulai segera.</p>
           </div>
           <div className="contact-links">
-            <a className="contact-link contact-link--primary" href={`mailto:${site.email}`}>
-              <span>Email</span>
-              <strong>{site.email}</strong>
+            <a className="contact-link" href={`mailto:${profile.email}`}>
+              <span className="label">email</span>
+              <span>{profile.email} ↗</span>
             </a>
-            <a className="contact-link" href={site.linkedin} target="_blank" rel="noreferrer">
-              <span>LinkedIn</span>
-              <strong>linkedin.com/in/zakaria-dwi-arman-maulana</strong>
+            <a className="contact-link" href={profile.github}>
+              <span className="label">github</span>
+              <span>github.com/TheArmanM ↗</span>
             </a>
-            <a className="contact-link" href={site.github} target="_blank" rel="noreferrer">
-              <span>GitHub</span>
-              <strong>github.com/TheArmanM</strong>
+            <a className="contact-link" href={profile.linkedin}>
+              <span className="label">linkedin</span>
+              <span>Zakaria Dwi Arman Maulana ↗</span>
+            </a>
+            <a className="contact-link" href={profile.instagram}>
+              <span className="label">instagram</span>
+              <span>@dwiarmanm_ ↗</span>
             </a>
           </div>
           <figure className="location-map">
