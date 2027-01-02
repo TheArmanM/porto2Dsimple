@@ -637,3 +637,8 @@ body {
   .hero__tools { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg) var(--space-sm); }
   .hero__tool img, .hero__tool svg { width: 36px; height: 36px; }
 }
+
+/* Map inside location card + spacing above hero tools strip */
+.location-map--card { margin-top: var(--space-md); }
+.location-map--card iframe { height: 180px; min-height: 0; aspect-ratio: auto; }
+.hero__tools { margin-top: var(--space-lg); }
