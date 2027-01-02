@@ -18,6 +18,15 @@ export function About() {
           <Reveal className="bg-card bg-card--lead">
             <span className="label">lokasi</span>
             <span className="bg-card__value">{profile.location}</span>
+            <figure className="location-map location-map--card">
+              <iframe
+                title="Peta Kabupaten Brebes, Jawa Tengah"
+                src="https://www.google.com/maps?q=Kabupaten+Brebes,+Jawa+Tengah&z=9&output=embed"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+            </figure>
           </Reveal>
           <Reveal className="bg-card" delay={0.08}>
             <span className="label">pendidikan</span>
@@ -32,4 +41,3 @@ export function About() {
     </section>
   );
 }
-
