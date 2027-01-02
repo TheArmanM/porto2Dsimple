@@ -17,12 +17,12 @@ const filters: readonly { id: Filter; label: string }[] = [
 
 export function ProjectIndex() {
   const [filter, setFilter] = useState<Filter>("semua");
-  const [selectedId, setSelectedId] = useState<string>(projects[0]?.id ?? "");
+  const [selectedId, setSelectedId] = useState<string | null>(null);
   const reduced = useReducedMotion();
   const visible = filter === "semua" ? projects : projects.filter((project) => project.category === filter);
-  const selected = visible.find((project) => project.id === selectedId) ?? visible[0];
+  const selected = visible.find((project) => project.id === selectedId);
 
-  if (!selected) return null;
+
 
   const transition = reduced
     ? { duration: 0 }
@@ -68,17 +68,17 @@ export function ProjectIndex() {
       <Reveal delay={0.16} className="work">
         <div className="work-list">
           {visible.map((project) => {
-            const active = project.id === selected.id;
+            const active = project.id === selected?.id;
             return (
               <div
                 className={`work-row${active ? " is-active" : ""}`}
                 key={project.id}
-                onMouseEnter={() => setSelectedId(project.id)}
+              
               >
                 <button
                   type="button"
                   className="work-row__btn"
-                  onClick={() => setSelectedId(project.id)}
+                  onClick={() => setSelectedId(active ? null : project.id)}
                   aria-pressed={active}
                 >
                   <span className="work-num num">{project.index}</span>
@@ -108,7 +108,7 @@ export function ProjectIndex() {
           })}
         </div>
 
-        <div className="work-panel">
+        {selected && (<div className="work-panel">
           <AnimatePresence mode="wait">
             <motion.div
               key={selected.id}
@@ -141,7 +141,7 @@ export function ProjectIndex() {
               </div>
             </motion.div>
           </AnimatePresence>
-        </div>
+        </div>)}
       </Reveal>
     </div>
   </section>
