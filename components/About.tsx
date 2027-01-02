@@ -45,7 +45,7 @@ export function About() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               className="bg-card__logo"
-              src="https://bnsp.go.id/assets/logo/logo.png"
+              src="https://bnsp.go.id/assets/landing-page/v3/img/bnsp-black.png"
               alt="Logo BNSP, Badan Nasional Sertifikasi Profesi"
               loading="lazy"
               referrerPolicy="no-referrer"
